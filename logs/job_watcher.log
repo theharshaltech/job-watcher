@@ -48832,3 +48832,33 @@
 2026-12-04 14:25:45 - INFO - Scraping complete. Total eligible jobs extracted: 1
 2026-12-04 14:25:45 - INFO - Total jobs returned from scraper: 1
 2026-12-04 14:25:45 - INFO - Execution finished. Found 0 new job alerts.
+2026-12-04 22:20:54 - INFO - =========================================
+2026-12-04 22:20:54 - INFO - AI Job Watcher service started.
+2026-12-04 22:20:54 - INFO - =========================================
+2026-12-04 22:20:54 - INFO - Scraping jobs for Cognizant...
+2026-12-04 22:20:57 - ERROR - Failed request for Cognizant: Status Code 429
+2026-12-04 22:20:57 - INFO - Scraping jobs for Infosys...
+2026-12-04 22:21:00 - ERROR - Failed request for Infosys: Status Code 429
+2026-12-04 22:21:00 - INFO - Scraping jobs for Accenture...
+2026-12-04 22:21:03 - INFO - Found 10 raw cards for Accenture
+2026-12-04 22:21:03 - INFO - Extracted 0 eligible jobs for Accenture
+2026-12-04 22:21:03 - INFO - Scraping jobs for Wipro...
+2026-12-04 22:21:05 - ERROR - Failed request for Wipro: Status Code 429
+2026-12-04 22:21:05 - INFO - Scraping jobs for Capgemini...
+2026-12-04 22:21:07 - INFO - Found 10 raw cards for Capgemini
+2026-12-04 22:21:07 - INFO - Extracted 1 eligible jobs for Capgemini
+2026-12-04 22:21:07 - INFO - Scraping jobs for Tata Consultancy Services...
+2026-12-04 22:21:10 - INFO - Found 10 raw cards for Tata Consultancy Services
+2026-12-04 22:21:10 - INFO - Extracted 0 eligible jobs for Tata Consultancy Services
+2026-12-04 22:21:10 - INFO - Scraping jobs for HCLTech...
+2026-12-04 22:21:13 - INFO - Found 10 raw cards for HCLTech
+2026-12-04 22:21:13 - INFO - Extracted 0 eligible jobs for HCLTech
+2026-12-04 22:21:13 - INFO - Scraping jobs for IBM...
+2026-12-04 22:21:15 - ERROR - Failed request for IBM: Status Code 429
+2026-12-04 22:21:15 - INFO - Scraping jobs for Deloitte...
+2026-12-04 22:21:18 - ERROR - Failed request for Deloitte: Status Code 429
+2026-12-04 22:21:18 - INFO - Scraping jobs for Tech Mahindra...
+2026-12-04 22:21:21 - ERROR - Failed request for Tech Mahindra: Status Code 429
+2026-12-04 22:21:21 - INFO - Scraping complete. Total eligible jobs extracted: 1
+2026-12-04 22:21:21 - INFO - Total jobs returned from scraper: 1
+2026-12-04 22:21:21 - INFO - Execution finished. Found 0 new job alerts.
