@@ -49624,3 +49624,34 @@
 2026-12-16 23:48:28 - INFO - Scraping complete. Total eligible jobs extracted: 0
 2026-12-16 23:48:28 - INFO - Total jobs returned from scraper: 0
 2026-12-16 23:48:28 - INFO - Execution finished. Found 0 new job alerts.
+2026-12-17 04:53:12 - INFO - =========================================
+2026-12-17 04:53:12 - INFO - AI Job Watcher service started.
+2026-12-17 04:53:12 - INFO - =========================================
+2026-12-17 04:53:12 - INFO - Scraping jobs for Cognizant...
+2026-12-17 04:53:14 - INFO - Found 10 raw cards for Cognizant
+2026-12-17 04:53:14 - INFO - Extracted 0 eligible jobs for Cognizant
+2026-12-17 04:53:14 - INFO - Scraping jobs for Infosys...
+2026-12-17 04:53:17 - ERROR - Failed request for Infosys: Status Code 429
+2026-12-17 04:53:17 - INFO - Scraping jobs for Accenture...
+2026-12-17 04:53:20 - INFO - Found 10 raw cards for Accenture
+2026-12-17 04:53:20 - INFO - Extracted 0 eligible jobs for Accenture
+2026-12-17 04:53:20 - INFO - Scraping jobs for Wipro...
+2026-12-17 04:53:22 - ERROR - Failed request for Wipro: Status Code 429
+2026-12-17 04:53:22 - INFO - Scraping jobs for Capgemini...
+2026-12-17 04:53:24 - ERROR - Failed request for Capgemini: Status Code 429
+2026-12-17 04:53:24 - INFO - Scraping jobs for Tata Consultancy Services...
+2026-12-17 04:53:26 - INFO - Found 10 raw cards for Tata Consultancy Services
+2026-12-17 04:53:26 - INFO - Extracted 0 eligible jobs for Tata Consultancy Services
+2026-12-17 04:53:26 - INFO - Scraping jobs for HCLTech...
+2026-12-17 04:53:29 - INFO - Found 10 raw cards for HCLTech
+2026-12-17 04:53:29 - INFO - Extracted 2 eligible jobs for HCLTech
+2026-12-17 04:53:29 - INFO - Scraping jobs for IBM...
+2026-12-17 04:53:31 - ERROR - Failed request for IBM: Status Code 429
+2026-12-17 04:53:31 - INFO - Scraping jobs for Deloitte...
+2026-12-17 04:53:33 - ERROR - Failed request for Deloitte: Status Code 429
+2026-12-17 04:53:33 - INFO - Scraping jobs for Tech Mahindra...
+2026-12-17 04:53:36 - INFO - Found 10 raw cards for Tech Mahindra
+2026-12-17 04:53:36 - INFO - Extracted 0 eligible jobs for Tech Mahindra
+2026-12-17 04:53:36 - INFO - Scraping complete. Total eligible jobs extracted: 2
+2026-12-17 04:53:36 - INFO - Total jobs returned from scraper: 2
+2026-12-17 04:53:36 - INFO - Execution finished. Found 0 new job alerts.
