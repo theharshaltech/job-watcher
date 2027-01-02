@@ -51710,3 +51710,33 @@
 2027-01-01 22:33:34 - INFO - Scraping complete. Total eligible jobs extracted: 0
 2027-01-01 22:33:34 - INFO - Total jobs returned from scraper: 0
 2027-01-01 22:33:34 - INFO - Execution finished. Found 0 new job alerts.
+2027-01-02 03:06:11 - INFO - =========================================
+2027-01-02 03:06:11 - INFO - AI Job Watcher service started.
+2027-01-02 03:06:11 - INFO - =========================================
+2027-01-02 03:06:11 - INFO - Scraping jobs for Cognizant...
+2027-01-02 03:06:14 - INFO - Found 10 raw cards for Cognizant
+2027-01-02 03:06:14 - INFO - Extracted 0 eligible jobs for Cognizant
+2027-01-02 03:06:14 - INFO - Scraping jobs for Infosys...
+2027-01-02 03:06:16 - ERROR - Failed request for Infosys: Status Code 429
+2027-01-02 03:06:16 - INFO - Scraping jobs for Accenture...
+2027-01-02 03:06:18 - INFO - Found 10 raw cards for Accenture
+2027-01-02 03:06:18 - INFO - Extracted 0 eligible jobs for Accenture
+2027-01-02 03:06:18 - INFO - Scraping jobs for Wipro...
+2027-01-02 03:06:21 - ERROR - Failed request for Wipro: Status Code 429
+2027-01-02 03:06:21 - INFO - Scraping jobs for Capgemini...
+2027-01-02 03:06:24 - ERROR - Failed request for Capgemini: Status Code 429
+2027-01-02 03:06:24 - INFO - Scraping jobs for Tata Consultancy Services...
+2027-01-02 03:06:25 - ERROR - Failed request for Tata Consultancy Services: Status Code 429
+2027-01-02 03:06:25 - INFO - Scraping jobs for HCLTech...
+2027-01-02 03:06:28 - INFO - Found 10 raw cards for HCLTech
+2027-01-02 03:06:28 - INFO - Extracted 2 eligible jobs for HCLTech
+2027-01-02 03:06:28 - INFO - Scraping jobs for IBM...
+2027-01-02 03:06:30 - ERROR - Failed request for IBM: Status Code 429
+2027-01-02 03:06:30 - INFO - Scraping jobs for Deloitte...
+2027-01-02 03:06:33 - INFO - Found 10 raw cards for Deloitte
+2027-01-02 03:06:33 - INFO - Extracted 0 eligible jobs for Deloitte
+2027-01-02 03:06:33 - INFO - Scraping jobs for Tech Mahindra...
+2027-01-02 03:06:35 - ERROR - Failed request for Tech Mahindra: Status Code 429
+2027-01-02 03:06:35 - INFO - Scraping complete. Total eligible jobs extracted: 2
+2027-01-02 03:06:35 - INFO - Total jobs returned from scraper: 2
+2027-01-02 03:06:35 - INFO - Execution finished. Found 0 new job alerts.
